@@ -25,7 +25,7 @@ public class Main2 {
             int rowAffected = stmt.executeUpdate(query);
 
             if (rowAffected > 0) {
-                System.out.println("Insert Succesfull, "+ rowAffected + " row(s) affected.");
+                System.out.println("Insert Successful, "+ rowAffected + " row(s) affected.");
             }
             else {
                 System.out.println("Insert Failed.");
