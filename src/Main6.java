@@ -15,7 +15,7 @@ public class Main6 {
 
         try {
             Class.forName("com.mysql.cj.jdbc.Driver");
-            System.out.println("Drivers loaded successfully");
+            System.out.println("Drivers loaded successfully!!");
         } catch(ClassNotFoundException e) {
             System.out.println(e.getMessage());
         }
@@ -23,6 +23,7 @@ public class Main6 {
 
         try {
             Connection connection = DriverManager.getConnection(url, username, password);
+            System.out.println("Connection Established Successfully!!");
             PreparedStatement preparedStatement = connection.prepareStatement(sqlQuery);
 
             Scanner scanner = new Scanner(System.in);
