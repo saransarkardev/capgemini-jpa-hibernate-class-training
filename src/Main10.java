@@ -43,7 +43,7 @@ public class Main10 {
 
                 System.out.print("Salary: ");
                 double salary = scanner.nextDouble();
-                scanner.nextLine();  // 🔥 FIXED
+                scanner.nextLine();
 
                 preparedStatement.setInt(1, id);
                 preparedStatement.setString(2, name);

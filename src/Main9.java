@@ -38,6 +38,7 @@ public class Main9 {
             connection.setAutoCommit(false);
 
             try{
+
                 PreparedStatement withdrawStatement = connection.prepareStatement(withdrawQuery);
                 PreparedStatement depositStatement = connection.prepareStatement(depositQuery);
 
@@ -53,14 +54,12 @@ public class Main9 {
                 if (rowsAffectedWithdraw > 0 && rowsAffectedDeposit > 0) {
                     connection.commit();
                     System.out.println("Transaction Successful..");
-                }
-                else {
+                } else {
                     connection.rollback();
                     System.out.println("Transaction Failed!!!");
                 }
 
-                withdrawStatement.close();
-                depositStatement.close();
+
 
             } catch (SQLException e) {
                 connection.rollback();
