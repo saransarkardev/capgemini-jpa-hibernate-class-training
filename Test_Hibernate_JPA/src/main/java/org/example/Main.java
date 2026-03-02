@@ -24,6 +24,7 @@ public class Main {
                 "Learn Advanced Hibernate",
                 "Understand mappings and relationships");
 
+
         System.out.println("Updated: " + updated);
 
 //        List<TaskDTO> all = dao.getAll();

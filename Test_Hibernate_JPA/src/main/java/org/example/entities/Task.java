@@ -17,6 +17,7 @@ public class Task {
     private String description;
 
     public Task() {
+
     }
 
     public Task(String title, String description) {

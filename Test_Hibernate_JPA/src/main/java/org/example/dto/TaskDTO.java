@@ -12,6 +12,7 @@ public class TaskDTO {
         this.description = description;
     }
 
+
     // No business logic
     // No JPA annotations
     // Just data
